@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorfly</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Colorfly</h1>
+        <p class="subtitulo">Generá paletas únicas con un solo clic</p>
+    </header>
+
+    <main>
+        <section class="controles">
+            <label for="tamano">Tamaño de paleta:</label>
+            <select id="tamano">
+                <option value="6">6 colores</option>
+                <option value="8">8 colores</option>
+                <option value="9">9 colores</option>
+            </select>
+            <div class="toggle-formato">
+                <button id="btnHex" class="toggle-btn activo">HEX</button>
+                <button id="btnHsl" class="toggle-btn">HSL</button>
+            </div>
+            <button id="btnGenerar">Generar paleta</button>
+            <button id="btnCopiarTodo" style="display:none;">📋 Copiar paleta</button>
+        </section>
+
+        <section class="como-usar">
+            <div class="paso">
+                <span class="paso-icono">🎨</span>
+                <p>Elegí el tamaño de tu paleta</p>
+            </div>
+            <div class="paso">
+                <span class="paso-icono">⚡</span>
+                <p>Presioná "Generar paleta"</p>
+            </div>
+            <div class="paso">
+                <span class="paso-icono">🔒</span>
+                <p>Bloqueá los colores que te gusten</p>
+            </div>
+            <div class="paso">
+                <span class="paso-icono">📋</span>
+                <p>Copiá colores individuales o toda la paleta</p>
+            </div>
+        </section>
+
+        <section class="paleta" id="paleta"></section>
+
+        <section class="vista-previa" id="vistaPrevia" style="display:none;">
+            <h2 class="titulo-seccion">Vista previa</h2>
+            <div class="preview-container" id="previewContainer">
+                <div class="preview-card" id="previewCard">
+                    <h3 id="previewTitulo">Título de ejemplo</h3>
+                    <p id="previewTexto">Así se vería tu paleta aplicada a un diseño real.</p>
+                    <button id="previewBtn">Botón de ejemplo</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="historial" id="historial" style="display:none;">
+            <h2 class="titulo-seccion">Historial de paletas</h2>
+            <div class="historial-lista" id="historialLista"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Hecho con ❤️ por <strong>Agustin</strong> · Proyecto M1 · Colorfly 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
